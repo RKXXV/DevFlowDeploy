@@ -12,11 +12,12 @@ services:
       dockerfile: Dockerfile
     environment:
       - MONGODB_URI=mongodb://db:27017/devflow?directConnection=true
-      - NEXTAUTH_SECRET=ваш_секрет_из_env
-      - AUTH_SECRET=ваш_секрет_из_env
+      - NEXTAUTH_SECRET=hjbQItQgIM5p3149+CNxvi/CmZfgtXxjLX1TD7A98+k=
+      - AUTH_SECRET=hjbQItQgIM5p3149+CNxvi/CmZfgtXxjLX1TD7A98+k=
       - AUTH_TRUST_HOST=true
       - NEXTAUTH_URL=https://devflow.localhost
       - AUTH_URL=https://devflow.localhost
+      - NEXT_PUBLIC_API_URL=http://app:3000
     depends_on:
       - db
     restart: unless-stopped
